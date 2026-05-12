@@ -1,0 +1,16 @@
+[
+    {
+        "id": 2,
+        "name": "Sony WH-1000XM5",
+        "price": 399,
+        "category": "Audio",
+        "description": "Premium wireless noise-cancelling headphones with high-resolution audio and long battery life."
+    },
+    {
+        "id": 3,
+        "name": "Dell XPS 15",
+        "price": 1899,
+        "category": "Computers",
+        "description": "High-performance laptop with Intel Core i7 processor, OLED display, and sleek aluminum design."
+    }
+]
